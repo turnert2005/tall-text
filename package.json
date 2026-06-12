@@ -1,0 +1,23 @@
+{
+  "name": "tall-text",
+  "version": "1.0.0",
+  "description": "Theme-aware multiline plain text field control for Azure DevOps work items. No more one-line truncation.",
+  "author": "Scott Turner",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/control.ts --bundle --outfile=dist/control.js --format=iife --sourcemap",
+    "watch": "esbuild src/control.ts --bundle --outfile=dist/control.js --format=iife --sourcemap --watch",
+    "typecheck": "tsc --noEmit",
+    "package": "npm run typecheck && npm run build && tfx extension create --manifest-globs vss-extension.json --output-path out",
+    "publish:dev": "npm run typecheck && npm run build && node scripts/publish.mjs"
+  },
+  "dependencies": {
+    "azure-devops-extension-sdk": "^5.0.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.1",
+    "tfx-cli": "^0.23.1",
+    "typescript": "^6.0.3"
+  }
+}

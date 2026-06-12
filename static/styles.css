@@ -1,0 +1,57 @@
+/* All colors come from ADO-injected theme CSS variables; never hardcode. */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+body {
+  padding: 4px 0 2px 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background-color: var(--background-color);
+  color: var(--text-primary-color);
+}
+
+.tt-textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1.4;
+  padding: 6px 8px;
+  color: var(--text-primary-color);
+  background-color: var(--background-color);
+  border: 1px solid rgba(var(--palette-neutral-20), 1);
+  border-radius: 2px;
+  resize: vertical;
+  min-height: 28px;
+}
+
+.tt-textarea:focus {
+  outline: 1px solid var(--communication-foreground);
+  outline-offset: -1px;
+  border-color: var(--communication-foreground);
+}
+
+.tt-textarea::placeholder {
+  color: var(--text-secondary-color);
+}
+
+.tt-textarea[readonly] {
+  background-color: transparent;
+  cursor: default;
+}
+
+.tt-hint {
+  color: var(--text-secondary-color);
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.tt-error {
+  color: var(--status-error-foreground);
+  font-size: 13px;
+}
