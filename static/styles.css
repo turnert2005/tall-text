@@ -51,6 +51,12 @@ body {
   margin-top: 4px;
 }
 
+.tt-notice {
+  color: var(--status-error-foreground);
+  font-size: 12px;
+  margin-top: 4px;
+}
+
 .tt-error {
   color: var(--status-error-foreground);
   font-size: 13px;

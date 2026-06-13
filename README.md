@@ -34,6 +34,11 @@ npm run typecheck  # tsc, no emit
 npm run package    # build + create .vsix via tfx
 ```
 
+## Provenance
+
+Tall Text is an independent clean-room implementation.
+It shares no code with any prior marketplace extension.
+
 ## License
 
 MIT.

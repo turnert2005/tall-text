@@ -107,6 +107,16 @@ Persisted height stays in v1.2.
 4. Verified cells: two instances on one form, new work item dialog, forced ReadOnly.
 5. Listing content requirements recorded: plainText field-creation trap walkthrough, inherited-process step zero, no-lock-in trust messaging, on-prem honesty line.
 
+## Adversarial Review Round 2 (2026-06-12)
+
+110-agent adversarial workflow: 35 raw findings, 24 confirmed after three-refuter verification, 11 refuted.
+Fixed in the round-2 build: host readonly state persisted across the pre-build event window; onUnloaded flush removed (cross-item write risk on form recycling); flushWrite pre-build guard; CRLF normalization at the value boundary; userDirty model closing the focused-load blur-wipe path; pre-first-load write gate; coalesced write-through (one payload per round trip, latest wins); rejection notice shown to the user; html numeric 4 added to the depth guard; spellcheck disabled above 50k chars; shipped vsix no longer contains the sourcemap; publish script hardened (quote-stripped .env parsing, publish-PAT preference warning, resolved tfx entry); .env.example added; clean-room provenance note.
+Verified clean: no EUPL code similarity (the prior extension compared line by line); vsix contents; PAT round-trip safety through spawnSync shell:false.
+
+HARD PUSH GATE: the existing git history predates the docs scrub and still contains internal references.
+The public GitHub repo MUST be created from a squashed clean root (orphan branch or fresh init), never by pushing this history.
+Gate command before any public push: `git log --all -p | grep -iE "internal-org-names"` must return zero hits on the published history.
+
 ## Risks & Unknowns
 
 - [ ] scott-turner publisher ID taken → fallback scottturner; surfaced in Task 2.
