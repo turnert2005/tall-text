@@ -40,6 +40,19 @@ Note on the config dialog: the control picker on the Definition tab shows a brok
 | 21 | Forced ReadOnly is copyable | readOnly property replaces disabled; box stays focusable and selectable | PASS, screenshot |
 | 22 | Rejected host write recovers | setFieldValue false/reject resets tracking and re-reads; blur retries | Code-reviewed; host-rule scenario not stageable in sandbox |
 
+## 0.3.4 round-2 rewrite re-verification (2026-06-12)
+
+The control core was substantially rewritten for the round-2 adversarial findings, so the live checks were re-run against 0.3.4 in scottturner-dev/lab.
+
+| # | Cell | Method | Result |
+|---|---|---|---|
+| 23 | Both instances render full multiline text, dark theme, no truncation/error/diagnostic | Screenshot | PASS |
+| 24 | No spurious dirty on load (Save + Revert disabled) | Accessibility snapshot | PASS |
+| 25 | Type marks dirty, Save persists, reload shows saved text | Scott, WI 1 | PASS |
+| 26 | Revert restores pre-edit value without page reload | Scott, WI 1 | PASS |
+| 27 | Empty box collapses to one row; focus expands | Scott, WI 2 | PASS |
+| 28 | Forced read-only second instance renders content, stays copyable | Screenshot + Scott | PASS |
+
 ## 1.0.0 listing additions (2026-06-12)
 
 | # | Cell | Method | Result |
