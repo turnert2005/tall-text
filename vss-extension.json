@@ -2,7 +2,7 @@
   "manifestVersion": 1,
   "id": "tall-text",
   "publisher": "scott-turner",
-  "version": "0.3.4",
+  "version": "1.0.0",
   "name": "Tall Text",
   "description": "Theme-aware multiline plain text fields for Azure DevOps work items. No more one-line truncation.",
   "categories": ["Azure Boards"],

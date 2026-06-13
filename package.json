@@ -1,6 +1,6 @@
 {
   "name": "tall-text",
-  "version": "0.3.4",
+  "version": "1.0.0",
   "description": "Theme-aware multiline plain text field control for Azure DevOps work items. No more one-line truncation.",
   "author": "Scott Turner",
   "license": "MIT",
