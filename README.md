@@ -10,8 +10,8 @@ Tall Text renders the full text in a properly sized box that matches your theme,
 
 ## Status
 
-1.0.0 publish candidate, pending publisher sign-off on the public listing.
-See `docs/plans/tall-text-v1.md` for the build plan and roadmap.
+Shipped. 1.0.0 is live on the Visual Studio Marketplace.
+See `docs/plans-completed/tall-text-v1.md` for the build history and roadmap.
 
 ## Control inputs
 
@@ -38,6 +38,12 @@ npm run package    # build + create .vsix via tfx
 
 Tall Text is an independent clean-room implementation.
 It shares no code with any prior marketplace extension.
+
+## Version History
+
+| Version | Date | Description |
+|---|---|---|
+| 1.0.0 | 2026-06-15 | Initial public release: theme-aware multiline plainText control with Rows, HelpText, Watermark, and ReadOnly inputs, empty-state collapse, drag-to-resize, and field-type guards. |
 
 ## License
 

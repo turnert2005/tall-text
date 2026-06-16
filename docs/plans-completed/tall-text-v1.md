@@ -1,12 +1,56 @@
 ---
-status: in-progress
+status: completed
 type: plan
 scope: L
 created: 2026-06-11
+completedDate: 2026-06-15
+lastUpdated: 2026-06-15
 roadmap-ref: none
 ---
 
 # Plan: Tall Text v1
+
+## Implementation Summary
+
+> Status: Completed
+> Completed: 2026-06-15
+> Verified by: user confirmation after live testing on User Story, Bug, Task, and Feature
+
+Built and shipped a theme-aware multiline plainText work item form control for Azure DevOps.
+Published 1.0.0 public on the marketplace (publisher scott-turner) and as a public MIT repo (github.com/turnert2005/tall-text).
+Survived two review rounds (round 1: 12 findings; round 2: a 110-agent adversarial workflow, 24 findings), all fixed and live-verified.
+Rolled out in production on flyfrontier across all four work item types: the control carries hint and watermark on Custom.BlockerReason and Custom.NextAction, native truncated controls hidden.
+
+### Completed Features
+
+| Component | Status | Notes |
+|---|---|---|
+| Theme-aware render (dark + light) | Done | CSS variables; the reason this exists |
+| Field sync | Done | Write-through, coalesced, echo-guarded, rejection recovery |
+| Configurable Rows | Done | 2 to 40, default 6 |
+| Empty-state collapse + watermark | Done | One row when empty and unfocused |
+| Inline help text | Done | Standing hint under the box |
+| Forced ReadOnly | Done | Display-only, stays selectable and copyable |
+| Drag-to-resize | Done | Session height via ResizeObserver |
+| Missing/wrong-type guards | Done | Friendly inline message, never a broken iframe |
+| Accessibility | Done | aria-label, aria-describedby, focus ring |
+| Public listing assets | Done | Icon, overview, dark + light screenshots, MIT |
+
+### Files Created
+
+- src/control.ts, static/control.html, static/styles.css
+- vss-extension.json, package.json, tsconfig.json
+- scripts/publish.mjs, scripts/dev_org_setup.py, scripts/make_icon.py
+- images/icon.png, images/screenshot-dark.png, images/screenshot-light.png
+- overview.md, README.md, LICENSE, .env.example
+- docs/test-matrix.md
+
+### Production rollout (consuming org)
+
+- Layout configured on all four types via scripts/20260613_tall_text_finish_rollout.py (in the consuming org's private repo)
+- Verified ALL GREEN, validated live by the owner
+
+---
 
 ## Summary
 
